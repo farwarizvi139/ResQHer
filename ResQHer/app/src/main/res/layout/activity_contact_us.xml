@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#CDF6FB"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/contact_us_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Contact Us"
+        android:layout_marginBottom="20dp"
+        android:fontFamily="serif"
+        android:textStyle="bold"
+        android:textAppearance="@style/TextAppearance.AppCompat.Large"
+        android:layout_gravity="center"
+        android:paddingBottom="16dp"/>
+
+    <TextView
+        android:id="@+id/company_email_label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Company Email:"
+        android:textColor="@color/black"
+        android:textStyle="bold"
+        android:paddingTop="8dp"/>
+
+    <TextView
+        android:id="@+id/company_email"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="support@safereach.com"
+        android:textColor="#223ABC"
+        android:paddingBottom="16dp"/>
+
+    <TextView
+        android:id="@+id/company_phone_label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Company Phone:"
+        android:textColor="@color/black"
+        android:textStyle="bold"
+        android:paddingTop="8dp"/>
+
+    <TextView
+        android:id="@+id/company_phone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="9699649282"
+        android:textColor="#223ABC"
+        android:paddingBottom="16dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Email:"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:paddingTop="8dp"/>
+
+    <EditText
+        android:id="@+id/contact_us_email"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:inputType="textEmailAddress"
+        android:background="@drawable/etbgshape2"
+        android:layout_marginTop="2dp"
+        android:layout_marginBottom="5dp"
+        android:paddingLeft="5dp"
+        android:hint="Your Email"
+        android:fontFamily="serif"
+        android:textSize="15dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Subject:"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:paddingTop="8dp"/>
+
+    <EditText
+        android:id="@+id/contact_us_subject"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:background="@drawable/etbgshape2"
+        android:paddingLeft="5dp"
+        android:layout_marginTop="2dp"
+        android:layout_marginBottom="10dp"
+        android:hint="Subject"
+        android:fontFamily="serif"
+        android:textSize="15dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Message:"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:paddingTop="8dp"/>
+
+    <EditText
+        android:id="@+id/contact_us_message"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Your Message"
+        android:fontFamily="serif"
+        android:textSize="15dp"
+        android:background="@drawable/etbgshape2"
+        android:paddingLeft="5dp"
+        android:layout_marginTop="2dp"
+        android:inputType="textMultiLine"
+        android:minLines="5"/>
+
+    <Button
+        android:id="@+id/contact_us_submit"
+        android:layout_width="130dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:fontFamily="serif"
+        android:textStyle="bold"
+        android:backgroundTint="#054070"
+        android:text="Submit"
+        android:layout_marginTop="30dp"/>
+</LinearLayout>

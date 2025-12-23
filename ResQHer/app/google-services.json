@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "323555441402",
+    "project_id": "safereach12",
+    "storage_bucket": "safereach12.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:323555441402:android:313177412acee2a4f2a743",
+        "android_client_info": {
+          "package_name": "com.example.resqher"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDnUiEcYMubGO8YShf9yklShAmDxU7xamo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:323555441402:android:85a82048c23bcea3f2a743",
+        "android_client_info": {
+          "package_name": "com.example.safereach"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDnUiEcYMubGO8YShf9yklShAmDxU7xamo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

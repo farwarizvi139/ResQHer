@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/menuHomeMyProfile"
+        android:title="My Profile"
+        app:showAsAction="always"
+        android:icon="@drawable/icon_my_profile">
+    </item>
+
+    <item
+        android:id="@+id/menuHomeContactUs"
+        android:title="Contact Us"
+        app:showAsAction="never">
+    </item>
+
+    <item
+        android:id="@+id/menuHomeAboutUs"
+        android:title="About Us"
+        app:showAsAction="never">
+    </item>
+
+    <item
+        android:id="@+id/menuHomeLogout"
+        android:title="Logout"
+        app:showAsAction="always"
+        android:icon="@drawable/icon_logout">
+    </item>
+
+
+    <item
+        android:id="@+id/menuHomeQRCode"
+        android:title="QR Code"
+        app:showAsAction="never"
+        android:icon="@drawable/icon_qr_code">
+    </item>
+
+</menu>

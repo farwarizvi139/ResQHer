@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/menuBottomNavHome"
+        android:title="Track Me"
+        app:showAsAction="never"
+        android:icon="@drawable/track_me"
+        app:iconTint="#008806" >
+    </item>
+
+    <item
+        android:id="@+id/menuBottomNavSOS"
+        android:title="SOS"
+        app:showAsAction="never"
+        android:icon="@drawable/sos"
+        app:iconTint="#008806" >
+    </item>
+
+    <item
+        android:id="@+id/menuBottomNavContact"
+        android:title="Contact"
+        app:showAsAction="never"
+        android:icon="@drawable/contact"
+        app:iconTint="#008806" >
+    </item>
+
+    <item
+        android:id="@+id/menuBottomNavHelp"
+        android:title="Help"
+        app:showAsAction="never"
+        android:icon="@drawable/help"
+        app:iconTint="#008806" >
+    </item>
+
+</menu>

@@ -1,0 +1,26 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Outer Shadow -->
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="#2C3E50"/>
+            <size
+                android:width="200dp"
+                android:height="200dp"/>
+        </shape>
+    </item>
+
+    <!-- Inner Circle (Main Button) -->
+    <item android:top="8dp" android:left="8dp">
+        <shape android:shape="oval">
+            <solid android:color="#3C6B80"/>
+            <size
+                android:width="200dp"
+                android:height="200dp"/>
+            <corners android:radius="100dp"/>
+            <stroke
+                android:width="4dp"
+                android:color="#1F4E63"/>
+        </shape>
+    </item>
+</layer-list>
